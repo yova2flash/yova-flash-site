@@ -14,7 +14,7 @@
     { "source": "/RamSR/ramdisk27/index.php", "destination": "/api/ramdisk27" },
     { "source": "/RamSR/ramdisk27", "destination": "/api/ramdisk27" },
     { "source": "/RamSR/(.*)", "destination": "https://iunlock.online/RamSR/$1" },
-    { "source": "/api.php", "destination": "https://iunlock.online/api.php" },
+    { "source": "/api.php", "destination": "/api/check_ecid" },
     { "source": "/(.*)", "destination": "https://iunlock.online/$1" }
   ]
 }
