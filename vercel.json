@@ -1,5 +1,12 @@
 {
   "version": 2,
+  "redirects": [
+    {
+      "source": "/Download/WinRa1n2.1.rar",
+      "destination": "https://github.com/yova2flash/yova-flash-ramdisks/releases/download/ramdisk/WinRa1n2.1.rar",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     { "source": "/", "destination": "/api/proxy" },
     { "source": "/RamSR/ramdisk/index.php", "destination": "/api/ramdisk" },
