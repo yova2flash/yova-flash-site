@@ -10,6 +10,10 @@ export default async function handler(req, res) {
     });
     let html = await upstream.text();
     html = html
+      .replace(/<title>[\s\S]*?<\/title>/i, '<title>YOVA FLASH</title>')
+      .replace(/<link[^>]*rel=["'](?:shortcut\s+)?icon["'][^>]*>/gi, '')
+      .replace(/<link[^>]*rel=["']apple-touch-icon["'][^>]*>/gi, '')
+      .replace(/<head([^>]*)>/i, '<head$1>\n  <link rel="icon" type="image/jpeg" href="/logo.jpeg" />\n  <link rel="shortcut icon" type="image/jpeg" href="/logo.jpeg" />')
       .replace(/https:\/\/iunlock\.online/gi, 'https://yova-flash-site.vercel.app')
       .replace(/iunlock\.online/gi, 'yova-flash-site.vercel.app')
       .replace(/iUnlock\s*Cloud\s*AIO\s*Pro\s*Tool/gi, 'YOVA FLASH')
