@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/RamSR/ramdisk/index.php", "destination": "/api/ramdisk" },
+    { "source": "/RamSR/ramdisk", "destination": "/api/ramdisk" },
+    { "source": "/RamSR/ramdisk27/index.php", "destination": "/api/ramdisk27" },
+    { "source": "/RamSR/ramdisk27", "destination": "/api/ramdisk27" },
+    { "source": "/RamSR/(.*)", "destination": "https://iunlock.online/RamSR/$1" },
+    { "source": "/api.php", "destination": "https://iunlock.online/api.php" }
+  ]
+}
